@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "config_id": "hero_a",
+  "theme_id": "hero_a_cyber",
+  "lane_width": 2.0,
+  "lane_count": 3,
+  "module_length": 20.0,
+  "base_speed": 11.5,
+  "max_speed": 34.0,
+  "speed_increase_per_100m": 0.65,
+  "gravity": 32.0,
+  "jump_velocity": 13.0,
+  "slide_duration": 0.72,
+  "one_hit_death": true
+}

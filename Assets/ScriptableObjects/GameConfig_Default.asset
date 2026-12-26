@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7353d867b5d30bf42b292b7ad983714a, type: 3}
+  m_Name: GameConfig_Default
+  m_EditorClassIdentifier: Assembly-CSharp::EndlessRunner.GameConfig
+  laneWidth: 2
+  laneCount: 3
+  moduleLength: 20
+  baseSpeed: 12
+  maxSpeed: 32
+  speedIncreasePer100m: 0.8
+  gravity: 34
+  jumpVelocity: 13.5
+  doubleJumpVelocity: 12.5
+  jumpPadVelocity: 20
+  fastFallVelocity: -28
+  slideDuration: 0.78
+  laneSwitchSmoothTime: 0.085
+  coyoteTime: 0.1
+  inputBufferTime: 0.16
+  oneHitDeath: 1
+  magnetRadius: 5.5
+  magnetDuration: 10
+  jetpackHeight: 4.2
+  jetpackDuration: 8
+  multiplierDuration: 20
+  swipeDeadZonePx: 64

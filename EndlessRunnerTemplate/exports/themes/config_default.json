@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "config_id": "default",
+  "theme_id": "default_city",
+  "lane_width": 2.0,
+  "lane_count": 3,
+  "module_length": 20.0,
+  "base_speed": 10.0,
+  "max_speed": 30.0,
+  "speed_increase_per_100m": 0.5,
+  "gravity": 30.0,
+  "jump_velocity": 12.0,
+  "slide_duration": 0.8,
+  "one_hit_death": true
+}

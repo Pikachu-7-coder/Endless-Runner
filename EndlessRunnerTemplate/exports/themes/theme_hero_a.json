@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "theme_id": "hero_a_cyber",
+  "game_title": "NEON VANGUARD",
+  "subtitle": "Cyber Night Reskin",
+  "character_id": "hero_a",
+  "atlas": {
+    "albedo": "blender/textures/atlas_hero_a.png",
+    "orm": "blender/textures/atlas_hero_a_orm.png",
+    "emissive": "blender/textures/atlas_hero_a_emissive.png"
+  },
+  "sky": {
+    "top_color": "#09041A",
+    "horizon_color": "#3B135E",
+    "ground_color": "#100B24"
+  },
+  "lighting": {
+    "sun_color": "#E0F2FE",
+    "sun_energy": 0.9,
+    "ambient_color": "#4C1D95",
+    "fog_color": "#1A0B33",
+    "fog_density": 0.014
+  },
+  "tints": {
+    "track_tint": "#C4B5FD",
+    "coin_tint": "#7CF7FF",
+    "obstacle_accent": "#FF2E97",
+    "jump_pad_glow": "#FF2E97"
+  },
+  "ui": {
+    "primary": "#FF2E97",
+    "secondary": "#00F0FF",
+    "accent": "#FACC15",
+    "panel_bg": "#09041AE0",
+    "text": "#E0F2FE",
+    "hud_coin": "#7CF7FF"
+  }
+}

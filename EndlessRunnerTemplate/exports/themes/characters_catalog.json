@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "characters": [
+    {
+      "character_id": "template",
+      "display_name": "Template",
+      "glb_path": "assets/models/characters/chr_template.glb",
+      "scale": 1.0,
+      "jump_velocity_multiplier": 1.0,
+      "slide_duration_multiplier": 1.0,
+      "magnet_duration": 10.0,
+      "default_theme_id": "default_city",
+      "default_config_id": "default"
+    },
+    {
+      "character_id": "hero_a",
+      "display_name": "Hero A (Neon Vanguard)",
+      "glb_path": "assets/models/characters/chr_hero_a.glb",
+      "scale": 1.0,
+      "jump_velocity_multiplier": 1.08,
+      "slide_duration_multiplier": 0.90,
+      "magnet_duration": 12.0,
+      "default_theme_id": "hero_a_cyber",
+      "default_config_id": "hero_a"
+    }
+  ]
+}
